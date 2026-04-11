@@ -43,8 +43,7 @@ Workflow จะ deploy ไฟล์จาก `apps/web/` ไปยัง GitHub 
 git clone https://github.com/pripramot/agent-aiops.git
 cd agent-aiops
 
-# แก้ไขหน้าเว็บ
-open apps/web/index.html   # หรือใช้ Live Server ใน VS Code
+# แก้ไขหน้าเว็บ — เปิด apps/web/index.html ในเบราว์เซอร์ หรือใช้ Live Server ใน VS Code
 
 # แก้ไข shared utilities
 code packages/shared/index.js
@@ -63,7 +62,7 @@ code packages/shared/index.js
 
 ### ระยะสั้น (Quick Wins)
 - **เพิ่ม `package.json` ที่ root** — ใช้ npm workspaces จัดการ monorepo ได้สะดวกขึ้น
-- **เพิ่ม `.nojekyll`** ใน `apps/web/` — ป้องกัน Jekyll ประมวลผลไฟล์ที่ไม่ต้องการ
+- **เพิ่ม `.nojekyll`** ใน `apps/web/` — ป้องกัน Jekyll ประมวลผลไฟล์ (ไฟล์นี้จะถูก deploy ไปพร้อมกับ artifact)
 - **เพิ่ม Linter (ESLint / Prettier)** — รักษาคุณภาพโค้ดให้สม่ำเสมอ
 
 ### ระยะกลาง (Feature Development)
