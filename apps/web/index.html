@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent AIOps – Digital Forensics ยุคใหม่</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap');
+    body { font-family: 'Sarabun', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-950 text-gray-100 antialiased">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 z-50 bg-gray-900/90 backdrop-blur border-b border-gray-800">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <span class="text-lg font-bold text-cyan-400">🔬 Agent AIOps</span>
+      <nav class="hidden sm:flex gap-6 text-sm text-gray-300">
+        <a href="#tools" class="hover:text-cyan-400 transition">เครื่องมือ</a>
+        <a href="#why" class="hover:text-cyan-400 transition">ทำไม AIOps?</a>
+        <a href="#get-started" class="hover:text-cyan-400 transition">เริ่มต้น</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-gray-950 via-gray-900 to-cyan-950 py-20 px-4 text-center">
+    <div class="max-w-3xl mx-auto">
+      <span class="inline-block bg-cyan-500/20 text-cyan-300 text-xs font-semibold px-3 py-1 rounded-full mb-4 tracking-wide uppercase">Open Source · AI-Powered · Thai-Ready</span>
+      <h1 class="text-3xl sm:text-5xl font-bold leading-tight mb-4">
+        แหล่งรวมเครื่องมือ<br/>
+        <span class="text-cyan-400">Digital Forensics</span> ยุคใหม่
+      </h1>
+      <p class="text-gray-300 text-base sm:text-lg mb-8 max-w-xl mx-auto leading-relaxed">
+        รวมพลังเครื่องมือโอเพ่นซอร์สชั้นนำสำหรับงานตรวจพิสูจน์พยานหลักฐานดิจิทัล บน iOS, Android และเครือข่าย — ขับเคลื่อนด้วย AI
+      </p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="#tools" class="bg-cyan-500 hover:bg-cyan-400 text-gray-950 font-semibold px-6 py-3 rounded-xl transition text-sm">ดูเครื่องมือทั้งหมด</a>
+        <a href="https://github.com/pripramot/agent-aiops" target="_blank" rel="noopener"
+           class="border border-gray-600 hover:border-cyan-400 text-gray-200 px-6 py-3 rounded-xl transition text-sm flex items-center justify-center gap-2">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.468-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23A11.51 11.51 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.652.242 2.873.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.61-2.807 5.625-5.479 5.92.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .321.216.694.825.576C20.565 21.796 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+    <!-- decorative blobs -->
+    <div class="absolute -top-16 -right-16 w-64 h-64 bg-cyan-700/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-16 -left-16 w-64 h-64 bg-indigo-700/20 rounded-full blur-3xl pointer-events-none"></div>
+  </section>
+
+  <!-- ===== TOOLS ===== -->
+  <section id="tools" class="py-16 px-4 bg-gray-900">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl sm:text-3xl font-bold text-center mb-2">🛠 เครื่องมือ Digital Forensics ที่รองรับ</h2>
+      <p class="text-center text-gray-400 mb-10 text-sm">คัดสรรเครื่องมือโอเพ่นซอร์สคุณภาพสูงสำหรับนักสืบสวนดิจิทัล</p>
+
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- MVT -->
+        <div class="bg-gray-800 rounded-2xl p-5 border border-gray-700 hover:border-cyan-500 transition group">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-2xl">📱</span>
+            <div>
+              <h3 class="font-semibold text-white group-hover:text-cyan-400 transition">MVT</h3>
+              <p class="text-xs text-gray-400">Mobile Verification Toolkit</p>
+            </div>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">ตรวจสอบร่องรอยการถูกเจาะระบบ (Compromise) บน iOS และ Android รองรับการตรวจหา Spyware เช่น Pegasus ด้วยความแม่นยำสูง</p>
+          <div class="mt-3 flex flex-wrap gap-1">
+            <span class="text-xs bg-cyan-900/50 text-cyan-300 px-2 py-0.5 rounded-full">iOS</span>
+            <span class="text-xs bg-cyan-900/50 text-cyan-300 px-2 py-0.5 rounded-full">Android</span>
+            <span class="text-xs bg-cyan-900/50 text-cyan-300 px-2 py-0.5 rounded-full">Spyware Detection</span>
+          </div>
+        </div>
+
+        <!-- ALEAPP -->
+        <div class="bg-gray-800 rounded-2xl p-5 border border-gray-700 hover:border-cyan-500 transition group">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-2xl">🤖</span>
+            <div>
+              <h3 class="font-semibold text-white group-hover:text-cyan-400 transition">ALEAPP</h3>
+              <p class="text-xs text-gray-400">Android Logs Events And Protobuf Parser</p>
+            </div>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">วิเคราะห์ Log และข้อมูลกิจกรรมบน Android แปลงข้อมูลดิบให้เป็นรายงาน HTML อ่านง่าย รองรับข้อมูลจาก WhatsApp, Instagram, และอื่นๆ</p>
+          <div class="mt-3 flex flex-wrap gap-1">
+            <span class="text-xs bg-emerald-900/50 text-emerald-300 px-2 py-0.5 rounded-full">Android</span>
+            <span class="text-xs bg-emerald-900/50 text-emerald-300 px-2 py-0.5 rounded-full">Log Analysis</span>
+          </div>
+        </div>
+
+        <!-- iLEAPP -->
+        <div class="bg-gray-800 rounded-2xl p-5 border border-gray-700 hover:border-cyan-500 transition group">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-2xl">🍎</span>
+            <div>
+              <h3 class="font-semibold text-white group-hover:text-cyan-400 transition">iLEAPP</h3>
+              <p class="text-xs text-gray-400">iOS Logs Events And Plists Parser</p>
+            </div>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">คู่ขนานกับ ALEAPP แต่เน้น iOS วิเคราะห์ร่องรอยกิจกรรม เช่น การโทร, ข้อความ, ตำแหน่งที่อยู่ และการใช้แอปพลิเคชัน</p>
+          <div class="mt-3 flex flex-wrap gap-1">
+            <span class="text-xs bg-purple-900/50 text-purple-300 px-2 py-0.5 rounded-full">iOS</span>
+            <span class="text-xs bg-purple-900/50 text-purple-300 px-2 py-0.5 rounded-full">Plist Parser</span>
+          </div>
+        </div>
+
+        <!-- AvillaForensics -->
+        <div class="bg-gray-800 rounded-2xl p-5 border border-gray-700 hover:border-cyan-500 transition group">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-2xl">🔍</span>
+            <div>
+              <h3 class="font-semibold text-white group-hover:text-cyan-400 transition">AvillaForensics</h3>
+              <p class="text-xs text-gray-400">All-in-One Mobile Extraction</p>
+            </div>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">เครื่องมือ All-in-one ดึงข้อมูลจาก Android และ iOS รวมถึงจัดการฐานข้อมูลจาก WhatsApp, Telegram และแอปยอดนิยมอื่นๆ</p>
+          <div class="mt-3 flex flex-wrap gap-1">
+            <span class="text-xs bg-yellow-900/50 text-yellow-300 px-2 py-0.5 rounded-full">iOS</span>
+            <span class="text-xs bg-yellow-900/50 text-yellow-300 px-2 py-0.5 rounded-full">Android</span>
+            <span class="text-xs bg-yellow-900/50 text-yellow-300 px-2 py-0.5 rounded-full">WhatsApp</span>
+          </div>
+        </div>
+
+        <!-- Whapa -->
+        <div class="bg-gray-800 rounded-2xl p-5 border border-gray-700 hover:border-cyan-500 transition group">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-2xl">💬</span>
+            <div>
+              <h3 class="font-semibold text-white group-hover:text-cyan-400 transition">Whapa</h3>
+              <p class="text-xs text-gray-400">WhatsApp Parser & Analyzer</p>
+            </div>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">วิเคราะห์ข้อมูล WhatsApp โดยเฉพาะ — ดึงข้อความ รายชื่อผู้ติดต่อ รูปภาพ และไฟล์มีเดีย พร้อมสร้างรายงานโดยละเอียด</p>
+          <div class="mt-3 flex flex-wrap gap-1">
+            <span class="text-xs bg-green-900/50 text-green-300 px-2 py-0.5 rounded-full">WhatsApp</span>
+            <span class="text-xs bg-green-900/50 text-green-300 px-2 py-0.5 rounded-full">Chat Analysis</span>
+          </div>
+        </div>
+
+        <!-- Sleuthkit / Autopsy -->
+        <div class="bg-gray-800 rounded-2xl p-5 border border-gray-700 hover:border-cyan-500 transition group">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-2xl">💽</span>
+            <div>
+              <h3 class="font-semibold text-white group-hover:text-cyan-400 transition">Sleuth Kit / Autopsy</h3>
+              <p class="text-xs text-gray-400">Disk Image Analysis</p>
+            </div>
+          </div>
+          <p class="text-sm text-gray-300 leading-relaxed">พื้นฐานสำหรับวิเคราะห์ Disk Image ทั้งจากคอมพิวเตอร์และมือถือ รองรับการทำงานร่วมกับระบบจัดการคดี (Case Management)</p>
+          <div class="mt-3 flex flex-wrap gap-1">
+            <span class="text-xs bg-orange-900/50 text-orange-300 px-2 py-0.5 rounded-full">Disk Forensics</span>
+            <span class="text-xs bg-orange-900/50 text-orange-300 px-2 py-0.5 rounded-full">Case Mgmt</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY AIOPS ===== -->
+  <section id="why" class="py-16 px-4 bg-gray-950">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-2xl sm:text-3xl font-bold mb-3">🤔 ทำไมต้อง Agent AIOps?</h2>
+      <p class="text-gray-400 mb-10 text-sm sm:text-base">การรวมพลัง AI เข้ากับงานสืบสวนดิจิทัล</p>
+
+      <div class="grid gap-6 sm:grid-cols-3 text-left">
+        <div class="bg-gray-800/60 rounded-2xl p-5 border border-gray-700">
+          <div class="text-3xl mb-3">⚡</div>
+          <h3 class="font-semibold mb-2 text-cyan-300">ความเร็วและอัตโนมัติ</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">AI Agent ทำงานวิเคราะห์พยานหลักฐานหลายพันรายการพร้อมกัน ลดเวลาจากหลายวันเหลือเพียงไม่กี่นาที</p>
+        </div>
+        <div class="bg-gray-800/60 rounded-2xl p-5 border border-gray-700">
+          <div class="text-3xl mb-3">🧠</div>
+          <h3 class="font-semibold mb-2 text-cyan-300">ตรวจจับรูปแบบซับซ้อน</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">ใช้ Machine Learning ตรวจหาพฤติกรรมผิดปกติและร่องรอยการโจมตีที่มนุษย์อาจมองข้ามได้</p>
+        </div>
+        <div class="bg-gray-800/60 rounded-2xl p-5 border border-gray-700">
+          <div class="text-3xl mb-3">📊</div>
+          <h3 class="font-semibold mb-2 text-cyan-300">รายงานอัจฉริยะ</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">สร้างรายงานภาษาไทยอ่านง่ายสำหรับนักสืบสวน ผู้พิพากษา และบุคลากรที่ไม่ใช่ผู้เชี่ยวชาญเทคนิค</p>
+        </div>
+      </div>
+
+      <!-- comparison table -->
+      <div class="mt-10 overflow-x-auto rounded-2xl border border-gray-700">
+        <table class="w-full text-sm text-left">
+          <thead class="bg-gray-800 text-gray-300">
+            <tr>
+              <th class="px-4 py-3">ความสามารถ</th>
+              <th class="px-4 py-3 text-center">เครื่องมือแบบเดิม</th>
+              <th class="px-4 py-3 text-center text-cyan-400">Agent AIOps</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-800">
+            <tr class="bg-gray-900/50">
+              <td class="px-4 py-3">วิเคราะห์อัตโนมัติ</td>
+              <td class="px-4 py-3 text-center text-red-400">บางส่วน</td>
+              <td class="px-4 py-3 text-center text-cyan-400">✅ เต็มรูปแบบ</td>
+            </tr>
+            <tr class="bg-gray-900/30">
+              <td class="px-4 py-3">รองรับหลาย Platform</td>
+              <td class="px-4 py-3 text-center text-yellow-400">จำกัด</td>
+              <td class="px-4 py-3 text-center text-cyan-400">✅ iOS, Android, PC</td>
+            </tr>
+            <tr class="bg-gray-900/50">
+              <td class="px-4 py-3">รายงานภาษาไทย</td>
+              <td class="px-4 py-3 text-center text-red-400">❌</td>
+              <td class="px-4 py-3 text-center text-cyan-400">✅ ในตัว</td>
+            </tr>
+            <tr class="bg-gray-900/30">
+              <td class="px-4 py-3">ค่าใช้จ่าย</td>
+              <td class="px-4 py-3 text-center text-red-400">สูงมาก</td>
+              <td class="px-4 py-3 text-center text-cyan-400">✅ Open Source</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GET STARTED ===== -->
+  <section id="get-started" class="py-16 px-4 bg-gray-900">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="text-2xl sm:text-3xl font-bold mb-4">🚀 เริ่มต้นใช้งาน</h2>
+      <p class="text-gray-400 mb-8 text-sm sm:text-base">โครงการนี้ใช้โครงสร้าง Monorepo — ง่ายต่อการพัฒนาและขยาย</p>
+      <div class="bg-gray-800 rounded-2xl p-5 text-left border border-gray-700 mb-6">
+        <pre class="text-sm text-cyan-300 overflow-x-auto"><code># Clone the repository
+git clone https://github.com/pripramot/agent-aiops.git
+
+# โครงสร้างโปรเจกต์
+agent-aiops/
+├── apps/
+│   └── web/          # หน้าเว็บนี้ (GitHub Pages)
+├── packages/
+│   └── shared/       # Logic ส่วนกลาง
+└── .github/
+    └── workflows/    # CI/CD อัตโนมัติ</code></pre>
+      </div>
+      <a href="https://github.com/pripramot/agent-aiops" target="_blank" rel="noopener"
+         class="inline-flex items-center gap-2 bg-cyan-500 hover:bg-cyan-400 text-gray-950 font-semibold px-8 py-3 rounded-xl transition">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.468-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23A11.51 11.51 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.652.242 2.873.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.61-2.807 5.625-5.479 5.92.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .321.216.694.825.576C20.565 21.796 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        ดูโค้ดบน GitHub
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-gray-950 border-t border-gray-800 py-8 px-4 text-center text-sm text-gray-500">
+    <p class="mb-1">© 2024 Agent AIOps · สร้างด้วย ❤️ เพื่อชุมชน Digital Forensics ไทย</p>
+    <p>Open Source · MIT License · <a href="https://github.com/pripramot/agent-aiops" class="text-cyan-500 hover:underline">GitHub</a></p>
+  </footer>
+
+</body>
+</html>
